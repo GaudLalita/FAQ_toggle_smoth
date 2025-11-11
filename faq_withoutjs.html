@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toggle without JS</title>
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family:Roboto,Arial,Helvetica,sans-serif;
+            box-sizing: border-box;
+            background:#fff;
+        }
+.faq-container{
+        display:flex;
+        border-radius:none;
+        margin:0px 60px 0px 60px;
+        background: #c7c6c6;
+    
+    }
+    
+.faq-box{
+    width:100%;
+   margin-bottom:0.8px;
+    background-color:#fff;
+}
+.faq-box input {
+        display: none;
+    }
+.faq-question {
+    position: relative;
+        height:60px;
+        display: block;
+        padding: 50px 0px 15px 7px;
+        color:#000;
+        cursor: pointer;
+        font-size:24px;
+        font-weight:300;
+    }
+    
+
+    .faq-answer {
+        background:#fff;
+        position:relative;
+        max-height: 0;
+        overflow: hidden;
+       transition: max-height 1.9s ease;
+        padding-left:1px;
+       padding-right:5px;
+    }
+    .faq-box input:checked ~ .faq-answer {
+       max-height: 100vh; 
+      
+    }
+
+.bg-h-img {
+    margin-top:35px;
+   height: 285px;
+   background-color:#3661da;
+   padding-top:140px;
+   padding-left: 40px;
+   border-radius:1px;
+   color:#fff;
+   
+}
+.anchor1{
+    color:#fafbfe;
+}
+
+.anchor{
+    color:#3661da;
+}
+.horizontal-line{
+    margin:0;
+
+}
+
+.faq-container .faq-box label::after{
+
+content:'V';
+position: absolute;
+right:20px;
+font-size: 15px;
+font-weight:bold;
+color:rgba(5, 108, 211, 0.96);
+transition:transform 1.7s; 
+
+}
+.faq-container .faq-box input:checked ~ label::after{
+    transform: rotate(180deg);
+    color:rgba(5, 108, 211, 0.96);
+}
+
+</style>
+</head>
+<body>
+    <div class="main-container">
+    <div class="bg-h-img"><!--top ka image or anything -->
+        <h1>Frequently Asked Questions</h1>
+    
+        <h5><a class="anchor1" href="#">Here are the answers to some of the most frequently asked questions about our JioGate
+                Residents.</a></h5>
+<!--faq section-->
+    </div>
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq1">
+            <label class="faq-question" for="faq1">What is the JioGate Security?</label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>JioGate is a mobile-based smart security application to enhance the safety of gated communities.
+                    JioGate will augment existing security in an intelligent and non-intrusive manner. Some of the
+                    capabilities of JioGate that you as a resident will enjoy are:
+                    <b>
+                        <br>Real-time domestic help management</b> - Get instant information about the presence/absence
+                    of your household help (e.g. Maids/Drivers/Cooks/Nannies) in the community. You will have the
+                    ability to hire domestic help from the app. Your domestic help is being provided with a passcode
+                    based on their government ID. That passcode has to be used at the gate for entry and exit.<br>
+                    <b>Pre-authorization of your guest for hassle free entry</b> - The guest will get an OTP in SMS that
+                    will be used at the gate to provide a seamless entry.
+                    <br><b>Digital validation at gate for improved security </b>- Digital record of service providers
+                    and delivery boys entering the premise and resident enabled workflow to validate visitors.
+                    Corporate-like concept of employee ID is applied by providing a unique passcode to all who are
+                    either working at a flat or working for a facility/society office. A check-in and check-out using
+                    the passcode is being instituted.
+                    Please click the link below for more details: 
+                    <a  class="anchor" href="https://youtu.be/eC69IwPkz54?si=aqT-byeJRktTYcgY">click here for a video link</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq2">
+            <label class="faq-question" for="faq2">Are there any hidden costs?</label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>No, the app is completely free for the residents. The management committee is required to subscribe  to the services from us. There are no hidden charges upon installation.
+                
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq3">
+            <label class="faq-question" for="faq3">What type of support is offered by JioGate?   </label>
+        
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p> We offer very comprehensive support. Our support staff are well-trained, helpful and
+                    service-oriented. JioGate's comprehensive support includes initial setup to load your complex
+                    details and past data, email support, training your society/estate manager, staff, guards and
+                    residents.
+
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq4">
+            <label class="faq-question" for="faq4">Why is Biometric not an ideal solution?</label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+               <p>
+                Biometric   data is highly sensitive and needs to be dealt with utmost care.  The infrastructure requirements are very high, and IT Act 20 requires that all biometric data be
+                renewed every 15 days.
+
+               </p>
+            </div>
+        </div>
+    </div>
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq5">
+            <label class="faq-question" for="faq5">Why is RFID not an ideal solution?</label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+               <p>
+
+                Even when residents vacate their flats, they can still retain the apartment RFID. This creates an issue. Additionally, the infrastructure to set up RFID tags and RFID readers are quite extensive. Not just that, the infrastructure cost is also quite high</p>
+                         
+
+               </p>
+            </div>
+        </div>
+    </div>
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq6">
+            <label class="faq-question" for="faq6">What are the challenges of implementing JioGate in our society?</label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+               <p>
+                The  major challenge is getting the guards comfortable with using  the app.  However, we provide extensive  training in  Hindi to  ensure that they are familiar with the working, usage, and processes of each feature. The Guard app is currently available in 7 Indian languages, and we will soon be adding more Indian languages to the app.
+               </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq">
+            <label class="faq-question" for="faq">Our staff is not comfortable with technology; can they adjust to JioGate?</label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>
+                    Yes, we have taken special care to make the JioGate app very simple to use for everyone; it shouldn't be a challenge to use. You may have to assist them initially if they still find it difficult.
+      
+                </p>
+            </div>
+        </div>
+    </div>
+<!--
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq">
+            <label class="faq-question" for="faq"></label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq">
+            <label class="faq-question" for="faq"></label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq">
+            <label class="faq-question" for="faq"></label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-box">
+            <input type="checkbox" id="faq">
+            <label class="faq-question" for="faq"></label>
+            <div class="faq-answer">
+                <hr  class="horizontal-line" color="blue" width="100%" height="1%">
+                <p>
+                    
+                </p>
+            </div>
+        </div>
+    </div> 
+    -->
+</div>
+
+</body>
+</html>
